@@ -16,3 +16,7 @@ Thumbs.db
 # Temporary files
 *.tmp
 *.swp
+dist
+node_modules
+preview.log
+verification/
